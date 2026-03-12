@@ -1,0 +1,19 @@
+{
+  "name": "promptfoo-lab",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "promptfoo": "^0.121.1"
+  },
+  "scripts": {
+    "eval": "bunx promptfoo eval",
+    "view": "bunx promptfoo view"
+  }
+}

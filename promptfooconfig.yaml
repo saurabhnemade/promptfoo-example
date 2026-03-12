@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+
+# Learn more about building a configuration: https://promptfoo.dev/docs/configuration/guide
+
+description: "My eval"
+
+prompts:
+  - file://prompts/summarize.txt
+
+providers:
+  - "openai:gpt-4o-mini"
+
+tests:
+  - vars:
+      text: "Promptfoo is a tool for testing prompts."
+    assert:
+      - type: contains
+        value: "testing"
+
+  - vars:
+      text: "Dogs are mammals."
+    assert:
+      - type: contains
+        value: mammal
+
+  - vars:
+      text: "The sun is a star."
+    assert:
+      - type: contains
+        value: star
